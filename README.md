@@ -8,6 +8,8 @@
 
 I write my lyrics and sing all the vocals. I also build the sites and tools around the music — a free live radio show for independent artists, an artist site, a jingle business, and a 21-site regional auction network — with help from my AI assistant.
 
+I run my businesses with my Grok Bot assistant, Bo, which handles my websites, code, and day-to-day work alongside me.
+
 [DANNYREESE70 LIVE](https://liveonairradiomusicreview.com) · [dannyreese70.com](https://www.dannyreese70.com) · [Jingles for Business](https://www.jinglesforbusiness.com)
 
 [![DANNYREESE70 LIVE](https://img.shields.io/badge/LIVE_SHOW-liveonairradiomusicreview.com-ff3b30?style=flat-square)](https://liveonairradiomusicreview.com)
