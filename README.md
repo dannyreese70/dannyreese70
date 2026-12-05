@@ -28,6 +28,8 @@ Artists can submit songs at any time, including while the show is on the air. Ea
 
 Optional paid extras are there if someone wants them, but they are not required to get on the air: Cut the Line ($10), Super Cut the Line ($40), and one optional Extra Song ($5). The site also has a mobile vote page, live chat, artist coaching, show sponsorships, and optional tips for the hosts.
 
+The public show-site code is in [dannyreese70-live-show](https://github.com/dannyreese70/dannyreese70-live-show).
+
 ### Music site
 **[www.dannyreese70.com](https://www.dannyreese70.com)** — my official artist website.
 
