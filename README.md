@@ -18,6 +18,7 @@ I run my businesses with my Grok Bot assistant, Bo, which handles my websites, c
 [![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://github.com/dannyreese70)
 [![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://github.com/dannyreese70)
 [![Cloudflare D1](https://img.shields.io/badge/Cloudflare-D1-F38020?style=flat-square)](https://github.com/dannyreese70)
+[![Lyric Tap Timer](https://img.shields.io/badge/TRY-Lyric_Tap_Timer-2ea44f?style=flat-square)](https://dannyreese70.github.io/lyric-tap-timer/)
 
 </div>
 
@@ -32,13 +33,21 @@ Optional paid extras are there if someone wants them, but they are not required 
 
 The public show-site code is in [dannyreese70-live-show](https://github.com/dannyreese70/dannyreese70-live-show).
 
-### Music site
+## Open-source tools
+
+MIT-licensed free tools I built for independent musicians:
+
+- **[Lyric Tap Timer](https://github.com/dannyreese70/lyric-tap-timer)**: play a song in your browser and tap as each lyric line starts to make a timed .lrc lyrics file. Try it live: https://dannyreese70.github.io/lyric-tap-timer/
+- **[lyric-line-video](https://github.com/dannyreese70/lyric-line-video)**: burns lyrics into a music video along the bottom of the screen, one line at a time, with ffmpeg (works with the .lrc files from the tap timer).
+- **[song-release-check](https://github.com/dannyreese70/song-release-check)**: checks a song file's length, loudness and size before you upload it to a distributor or a show.
+
+## Music site
 **[www.dannyreese70.com](https://www.dannyreese70.com)** — my official artist website.
 
-### Jingles for Business
+## Jingles for Business
 **[www.jinglesforbusiness.com](https://www.jinglesforbusiness.com)** — custom jingles for radio, TV, podcasts, and local businesses, written and sung by me.
 
-### Regional auction-site network
+## Regional auction-site network
 A 21-site network of online auction platforms, each on its own domain, covering Texas and southern Oklahoma.
 
 | Site | URL |
